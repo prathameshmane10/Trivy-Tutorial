@@ -37,6 +37,8 @@ Run:
 sudo apt-get update -y
 ```
 
+**Example: updating the Ubuntu package index**
+
 ![Ubuntu package update](./images/Installation-1.png)
 
 ### 2. Install the required packages
@@ -48,6 +50,8 @@ sudo apt-get install -y wget gnupg
 ```
 
 `wget` downloads files, while `gnupg` verifies package signatures.
+
+**Example: installing `wget` and `gnupg`**
 
 ![Installing wget and gnupg](./images/Installation-2.png)
 
@@ -73,6 +77,8 @@ sudo apt-get install -y trivy
 
 This refreshes APT so that it can find the new repository and installs Trivy.
 
+**Example: adding the repository and installing Trivy**
+
 ![Adding the Trivy repository and installing Trivy](./images/Installation-3.png)
 
 ## Verify the Installation
@@ -81,6 +87,12 @@ Check the installed Trivy version:
 
 ```bash
 trivy --version
+```
+
+The installation screenshot shows Trivy version `0.77.0`:
+
+```text
+trivy 0.77.0
 ```
 
 ## Run a Test Scan
